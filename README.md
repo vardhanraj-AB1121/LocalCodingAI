@@ -159,7 +159,7 @@ All inference runs locally through Ollama; downloading dependencies and model fi
 ### 1. Clone the repository
 
 ```powershell
-git clone https://github.com/YOUR_USERNAME/LocalCodingAI.git
+git clone https://github.com/vardhanrajt6-pixel/LocalCodingAI.git
 cd LocalCodingAI
 ```
 
