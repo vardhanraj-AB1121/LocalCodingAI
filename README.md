@@ -163,8 +163,6 @@ git clone https://github.com/vardhanrajt6-pixel/LocalCodingAI.git
 cd LocalCodingAI
 ```
 
-Replace `YOUR_USERNAME` with your GitHub username and use your actual repository name.
-
 ### 2. Install the backend
 
 ```powershell
