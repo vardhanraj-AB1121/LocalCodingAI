@@ -1,0 +1,33 @@
+.page { max-width: 1140px; margin: 0 auto; padding: 24px 20px 65px; color: #e8eef8; }
+.page h1 { font-size: 1.65rem; margin: 15px 0 8px; }
+.page h2 { font-size: 1.13rem; margin: 0 0 13px; }
+.page h3 { font-size: 1rem; margin: 4px 0 10px; }
+.page p { line-height: 1.55; }
+.nav { display: flex; flex-wrap: wrap; gap: 17px; font-size: .9rem; }
+.nav a { color: #9ec5ff; text-decoration: none; }
+.nav a:hover { text-decoration: underline; }
+.panel { margin-top: 20px; padding: 19px; border: 1px solid #32425b; border-radius: 13px; background: #151e2d; }
+.hint { color: #b8c5d8; font-size: .89rem; }
+.row { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; }
+.field { display: flex; flex-direction: column; flex: 1; gap: 8px; min-width: 210px; margin: 10px 0; font-size: .91rem; }
+.field input, .field select, .field textarea { box-sizing: border-box; width: 100%; background: #0c1423; border: 1px solid #4c5e75; border-radius: 8px; padding: 10px; color: #f0f3fa; font: inherit; }
+.page button { cursor: pointer; color: #fff; border-radius: 8px; background: #2356a5; padding: 10px 14px; border: 1px solid #6784ad; }
+.page button:disabled { opacity: .48; cursor: not-allowed; }
+.page button:hover:enabled { background: #346ac0; }
+.page button.secondary { background: #28384e; }
+.page button.danger { background: #642e38; font-size: .78rem; padding: 6px 11px; margin-left: auto; }
+.error, .notice { padding: 12px; border-radius: 8px; }
+.error { background: #57232c; }
+.notice { background: #1d4455; }
+.columns { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-height: 330px; overflow-y: auto; }
+.columns li { overflow-wrap: anywhere; font-size: .84rem; margin: 6px 0; }
+.noteList { margin-top: 14px; }
+.note { border-top: 1px solid #38485d; padding: 11px 0; }
+.note p { white-space: pre-wrap; overflow-wrap: anywhere; margin-bottom: 0; }
+.note small, .history span { color: #b1bfce; }
+.answer { margin-top: 17px; border: 1px solid #455c78; border-radius: 9px; padding: 14px; }
+.answer pre { font: inherit; font-size: .88rem; white-space: pre-wrap; overflow-wrap: anywhere; max-height: 400px; overflow-y: auto; }
+.history { padding-left: 22px; }
+.history li { border-bottom: 1px solid #344259; padding: 8px 0; line-height: 1.5; overflow-wrap: anywhere; }
+.history span { display: block; font-size: .78rem; }
+@media (max-width: 650px) { .page { padding: 14px 12px 42px; } .panel { padding: 12px; } .columns { grid-template-columns: 1fr; } }

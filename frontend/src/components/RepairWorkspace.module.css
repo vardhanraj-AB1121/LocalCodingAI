@@ -1,0 +1,28 @@
+.page { max-width:1100px; margin:0 auto; padding:24px 20px 64px; color:#e8eef8; }
+.page h1 { margin:14px 0 5px; font-size:1.7rem; }
+.page h2 { margin:0 0 13px; font-size:1.15rem; }
+.page h3 { font-size:1rem; margin:12px 0; }
+.page p { line-height:1.55; }
+.nav { display:flex; flex-wrap:wrap; gap:17px; font-size:.9rem; }
+.nav a { color:#91b8ff; text-decoration:none; }
+.nav a:hover { text-decoration:underline; }
+.panel { background:#141c2c; border:1px solid #32425b; border-radius:12px; margin-top:20px; padding:18px; }
+.inline { display:flex; gap:14px; align-items:end; justify-content:space-between; flex-wrap:wrap; }
+.field { display:flex; gap:8px; flex-direction:column; flex:1; font-size:.92rem; margin:14px 0; }
+.field select, .field textarea { background:#0e1421; border:1px solid #46566d; border-radius:8px; color:#f0f3fa; padding:11px; width:100%; min-width:220px; }
+.page button { border:1px solid #5675a0; border-radius:8px; background:#2454aa; color:white; padding:10px 14px; cursor:pointer; }
+.page button:hover:enabled { background:#356cc2; }
+.page button:disabled { opacity:.48; cursor:not-allowed; }
+.page button.secondary { background:#27344a; margin-left:8px; }
+.hint { color:#a9b7cb; font-size:.9rem; }
+.fileList { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:7px; max-height:240px; overflow:auto; }
+.fileChoice { display:flex; gap:8px; align-items:center; border:1px solid #34435b; padding:8px; border-radius:6px; font-size:.85rem; }
+.fileChoice code { word-break:break-word; }
+.ack { display:flex; align-items:flex-start; gap:10px; margin:14px 0; line-height:1.55; }
+.ack input { margin-top:5px; }
+.error { padding:12px; background:#51242b; border-radius:8px; margin-top:16px; }
+.result { border-top:1px solid #34435b; padding-top:12px; margin-top:16px; }
+.result pre { padding:12px; max-height:330px; white-space:pre-wrap; overflow:auto; overflow-wrap:anywhere; background:#090f1a; color:#d5e5ff; font-size:.8rem; border-radius:8px; }
+.history { display:block; text-align:left; width:100%; margin-top:8px; background:#26344d!important; }
+.history span { display:block; font-size:.8rem; margin-top:3px; color:#bbc9d9; }
+@media(max-width:600px) { .page { padding:14px 12px 40px; } .panel { padding:12px; } }

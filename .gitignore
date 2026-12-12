@@ -1,0 +1,73 @@
+# LocalCodingAI - source-only repository
+# Generated content, local state, secrets, downloaded models and dependencies
+# must remain outside Git. Keep these locally or back them up separately.
+
+# Secrets and private configuration (any directory)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.secret
+
+# Python environments, bytecode, test/build artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Node / Next.js dependencies and generated artifacts
+node_modules/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+
+# Runtime databases and logs
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.log
+*.bak
+*.tmp
+
+# Local data and autonomous projects (do not delete without a backup)
+/data/
+/workspaces/
+/docker-data/
+
+# Installed Ollama program and downloaded model weights
+/ollama/
+/models/
+
+# Dependency caches
+/npm-cache/
+/pip-cache/
+
+# Previous local backup snapshots
+/stage3_file_backup_*/
+
+# Stage 10 runtime evaluations; benchmark definitions remain tracked
+/stage10/results/
+
+# Generated ZIP archives and local file inventories
+*.zip
+/LocalCodingAI_FileList.txt
+
+# Local editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

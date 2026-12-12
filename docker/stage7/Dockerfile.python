@@ -1,0 +1,6 @@
+# This image is built explicitly by the user once. Network is disabled at runtime.
+FROM python:3.12-slim
+RUN python -m pip install --no-cache-dir 'pytest>=8,<10'
+WORKDIR /workspace
+# --user is also enforced by docker run; do not rely on image defaults alone.
+USER 65534:65534

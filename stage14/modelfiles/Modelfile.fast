@@ -1,0 +1,6 @@
+# Optional separate Ollama alias; does not modify existing qwen2.5-coder:3b.
+FROM qwen2.5-coder:3b
+PARAMETER num_ctx 2048
+PARAMETER num_predict 128
+PARAMETER temperature 0
+PARAMETER seed 42

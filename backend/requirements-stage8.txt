@@ -1,0 +1,3 @@
+# Installs into the existing backend .venv; Stage 1-7 requirements remain unchanged.
+langgraph>=1.0,<2
+pytest-asyncio>=0.24,<2

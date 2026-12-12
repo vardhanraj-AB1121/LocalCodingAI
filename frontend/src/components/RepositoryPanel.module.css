@@ -1,0 +1,29 @@
+.root { color: #e8effa; font-family: inherit; }
+.header { display:flex; align-items:center; gap:16px; margin-bottom:25px; }
+.header h1 { font-size:25px; font-weight:750; margin:0 0 6px; }
+.header p { color:#93a8be; font-size:12px; margin:0; }
+.panel { background:#161f2b; border:1px solid #344454; border-radius:15px; padding:22px; margin-bottom:16px; }
+.panel h2 { font-size:16px; margin:0 0 16px; }
+.panel label { display:block; color:#b7c9db; font-size:12px; margin-bottom:8px; }
+.panel select,.panel textarea { color:#eef6ff; background:#0c1420; border:1px solid #405269; border-radius:9px; padding:11px 13px; font:inherit; font-size:13px; }
+.panel select { flex:1; min-width:180px; }
+.panel textarea { display:block; width:100%; resize:vertical; margin-bottom:12px; }
+.row { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-bottom:11px; }
+.row button,.panel>.primary { display:inline-flex; align-items:center; gap:8px; border:0; border-radius:9px; padding:11px 15px; font:inherit; font-weight:700; font-size:12px; cursor:pointer; }
+.primary { background:#68b6f4; color:#0b2034; }
+.secondary { background:#2b3b51; color:#e5f1ff; }
+.stop { background:#ee8a93; color:#231219; }
+.options { padding:6px 0 12px; }
+.options label { display:flex; align-items:center; gap:9px; margin:0; }
+.options input { accent-color:#68b6f4; }
+.status { background:#202e40; border-radius:8px; font-size:12px; color:#c7d6e7; padding:11px; margin-top:13px; overflow-wrap:anywhere; }
+.stats { color:#91bfe5; font-size:12px; }
+.match,.message { padding:13px 0; border-bottom:1px solid #324051; }
+.match strong,.message strong { font-size:12px; color:#b7dcff; }
+.match span { font-size:11px; color:#8fa2b4; margin-left:10px; }
+.match pre,.message pre { font:12px/1.6 Consolas,monospace; white-space:pre-wrap; overflow-wrap:anywhere; color:#cbd6e6; background:#0c1622; border-radius:7px; padding:13px; overflow-x:auto; }
+.sources { color:#c6ddf8; font-size:12px; margin-top:15px; line-height:1.85; }
+.sources small { color:#91a4b7; }
+.hint { font-size:11px; color:#8c9cac; }
+.row button:disabled,.panel>.primary:disabled { opacity:.5; cursor:not-allowed; }
+@media(max-width:650px){.panel{padding:14px}.header h1{font-size:20px}.row select{width:100%}}

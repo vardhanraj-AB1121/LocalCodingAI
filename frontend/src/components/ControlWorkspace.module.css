@@ -1,0 +1,43 @@
+.page { max-width: 1130px; margin: 0 auto; padding: 32px 22px 88px; color: var(--foreground, #e4e8ec); }
+.page h1 { font-size: clamp(28px, 5vw, 36px); letter-spacing: -1px; margin: 4px 0 8px; }
+.page h2 { font-size: 20px; line-height: 1.3; margin: 0 0 15px; }
+.page h3 { font-size: 16px; margin: 0 0 8px; }
+.page p { line-height: 1.5; }
+.nav { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 30px; font-size: 14px; }
+.nav a { color: #70b5ff; text-decoration: none; }
+.nav a:hover, .links a:hover, .feature a:hover { text-decoration: underline; }
+.eyebrow { color: #70b5ff; font-size: 12px; font-weight: 700; letter-spacing: 2px; }
+.intro { max-width: 760px; opacity: .83; margin-bottom: 26px; }
+.section { border: 1px solid #465165; border-radius: 15px; padding: clamp(17px, 3vw, 26px); margin: 18px 0; background: rgba(130,145,170,.05); }
+.heading { display: flex; justify-content: space-between; flex-wrap: wrap; align-items: baseline; gap: 16px; }
+.page button { color: #fff; background: #2156a0; border: 1px solid #4788d3; border-radius: 8px; padding: 9px 16px; cursor: pointer; font-size: 14px; }
+.page button:disabled { opacity: .45; cursor: default; }
+.metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 14px 0; }
+.metric { display: flex; flex-direction: column; gap: 7px; border: 1px solid #445064; border-radius: 10px; padding: 16px; min-width: 0; }
+.metric span { font-size: 13px; opacity: .75; }
+.metric strong { font-size: 22px; }
+.metric small { font-size: 12px; opacity: .72; overflow-wrap: anywhere; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chips span { padding: 5px 9px; border: 1px solid #465165; border-radius: 100px; font-size: 12px; }
+.workflow { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 14px; }
+.workflowCard { border: 1px solid #465165; border-radius: 10px; padding: 17px; }
+.workflowCard p { font-size: 14px; opacity: .83; }
+.links { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+.links a, .feature a { color: #70b5ff; text-decoration: none; }
+.links a { font-size: 13px; }
+.subhead { margin-top: 26px !important; }
+.features { display: grid; gap: 0; border-top: 1px solid #465165; }
+.feature { display: grid; grid-template-columns: 2fr 1fr 100px; gap: 12px; align-items: center; border-bottom: 1px solid #465165; padding: 11px 2px; font-size: 14px; }
+.feature span { opacity: .7; }
+.feature strong { font-size: 12px; text-align: right; }
+.ok { color: #4bc79c; }.warn { color: #eeb966; }
+.audit { display: grid; gap: 12px; }.auditRow { display: flex; align-items: flex-start; gap: 15px; }
+.auditRow strong { font-size: 14px; }.auditRow p { margin: 4px 0 6px; font-size: 13px; opacity: .78; }
+.tag { min-width: 75px; text-align: center; font-size: 10px; font-weight: bold; padding: 5px; border-radius: 5px; margin-top: 1px; }
+.pass { color: #9ce6bb; border: 1px solid #369467; }.fail { color: #ff9292; border: 1px solid #b64d4d; }
+.warn { color: #f2d78e; border: 1px solid #a97d35; }.manual, .info { color: #a7bdd8; border: 1px solid #6b86ab; }
+.checklist { display: grid; gap: 13px; margin: 18px 0; }.checkItem { display: flex; align-items: flex-start; gap: 11px; font-size: 14px; cursor: pointer; }
+.checkItem input { margin-top: 4px; accent-color: #4892df; width: 15px; height: 15px; flex: none; }
+.result { font-weight: bold; margin: 18px 0 10px; }.actions { display: flex; gap: 10px; margin-top: 16px; }
+.small { font-size: 12px; opacity: .68; margin-top: 14px; }.error { color: #ff9999; font-weight: 600; }
+@media (max-width: 680px) { .metrics, .workflow { grid-template-columns: 1fr; } .feature { grid-template-columns: 1.5fr 1fr 70px; gap: 5px; } .page { padding: 20px 13px 60px; } }

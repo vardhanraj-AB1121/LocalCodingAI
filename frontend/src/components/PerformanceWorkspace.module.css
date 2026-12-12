@@ -1,0 +1,27 @@
+.page { max-width: 1060px; margin: 0 auto; padding: 34px 22px 70px; color: var(--foreground, #e4e8ec); }
+.page h1 { margin: 12px 0 6px; font-size: 28px; line-height: 1.2; }
+.page h2 { font-size: 19px; margin: 0 0 14px; }
+.page p { line-height: 1.6; }
+.nav { display:flex; flex-wrap:wrap; gap:17px; margin-bottom:24px; font-size:14px; }
+.nav a { color:inherit; text-decoration:underline; text-underline-offset:3px; }
+.muted { opacity:0.77; }
+.panel { border:1px solid #68758755; border-radius:14px; margin-top:22px; padding:22px; background: #7e8b9c0b; }
+.row { display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin:10px 0; }
+.stats { display:grid; grid-template-columns: repeat(auto-fit,minmax(170px,1fr)); gap:12px; margin:12px 0; }
+.stat { border:1px solid #68758766; border-radius:10px; padding:14px; }
+.stat strong { font-size:21px; display:block; margin-top:5px; font-variant-numeric:tabular-nums; }
+.kicker { font-size:12px; opacity:0.76; text-transform:uppercase; letter-spacing:.04em; }
+.button { padding:10px 15px; border-radius:8px; border:1px solid #667a8b; background:#245c8b; color:#fff; font-weight:600; cursor:pointer; }
+.button:disabled { opacity:0.55; cursor:not-allowed; }
+.secondary { background:transparent; color:inherit; }
+.select { border:1px solid #84929b; border-radius:8px; padding:10px; color:inherit; background:transparent; }
+.select option { color:black; }
+.table { border-collapse:collapse; width:100%; font-size:13px; }
+.table th,.table td { text-align:left; vertical-align:top; padding:10px 7px; border-bottom:1px solid #68758755; }
+.table th { font-weight:600; }
+.tableWrap { overflow-x:auto; }
+.error { border:1px solid #b84b4b; border-radius:8px; padding:12px; color:#f29b9b; }
+.notice { border:1px solid #3c9370; border-radius:8px; padding:10px; }
+.warning { border-left:3px solid #d9a048; padding:10px 14px; margin:14px 0; background:#a37d240f; }
+.code { display:block; white-space:pre-wrap; overflow-wrap:anywhere; background:#15202b; color:#e6f0ff; padding:12px; border-radius:8px; font-size:12px; }
+@media (max-width:600px) { .page { padding:20px 13px 40px; } .page h1 { font-size:23px; } .panel { padding:14px; } }
